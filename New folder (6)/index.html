@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health & Fitness Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Health & Fitness Hub</h1>
+    <button onclick="toggleMode()">🌙 Dark Mode</button>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#bmi">BMI</a>
+    <a href="#workout">Workouts</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Your guide to fitness, nutrition, and healthy living.</p>
+</section>
+
+<section id="bmi">
+    <h2>BMI Calculator</h2>
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <input type="number" id="height" placeholder="Height (cm)">
+    <button onclick="calculateBMI()">Calculate</button>
+    <p id="result"></p>
+</section>
+
+<section id="workout">
+    <h2>Workout Plans</h2>
+    <select onchange="filterWorkout(this.value)">
+        <option value="all">All</option>
+        <option value="beginner">Beginner</option>
+        <option value="advanced">Advanced</option>
+    </select>
+
+    <ul id="workoutList">
+        <li class="beginner">Walking – 20 min</li>
+        <li class="beginner">Basic Yoga</li>
+        <li class="advanced">HIIT Training</li>
+        <li class="advanced">Weight Lifting</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <button onclick="submitForm()">Submit</button>
+    <p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
